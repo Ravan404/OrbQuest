@@ -125,7 +125,7 @@ jobs:
 
       - name: Cache the toolchain
         id: winlibs
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ${{ runner.temp }}\winlibs
           key: winlibs-${{ env.WINLIBS_SHA256 }}
