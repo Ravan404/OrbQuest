@@ -1,0 +1,24 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-04T07:59:02.613Z",
+  "checkedThrough": "2026-12-03T09:54:37.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ybofec",
+      "title": "Discords actions contradict their own words?",
+      "selfText": "The message states that they aren't taking any action and that this is just a warning. Still they proceed to limit me. How does that make sense and has anyone else gotten this?",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ybofec/",
+      "createdAt": "2026-12-03T08:00:26.000Z"
+    },
+    {
+      "id": "1ybq7zl",
+      "title": "Firefox quest",
+      "selfText": "Why isnt discord detecting firefox? I am currently using it to type this post yet it doesnt pick it up, I also have it enabled in the registered games settings",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ybq7zl/firefox_quest/",
+      "createdAt": "2026-12-03T09:54:37.000Z"
+    }
+  ]
+}
