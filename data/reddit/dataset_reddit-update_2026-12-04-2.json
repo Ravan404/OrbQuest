@@ -1,0 +1,24 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-04T20:55:19.955Z",
+  "checkedThrough": "2026-12-04T18:47:39.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ycu174",
+      "title": "Petit Planet Quest",
+      "selfText": "`Win64\\petitplanet.exe`",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ycu174/petit_planet_quest/",
+      "createdAt": "2026-12-04T17:28:48.000Z"
+    },
+    {
+      "id": "1ycw0tx",
+      "title": "nitro credit price doubled",
+      "selfText": "can you hear my heart shattering from here",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ycw0tx/",
+      "createdAt": "2026-12-04T18:47:39.000Z"
+    }
+  ]
+}

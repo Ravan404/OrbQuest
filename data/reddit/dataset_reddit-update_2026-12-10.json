@@ -1,0 +1,31 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-10T03:12:17.066Z",
+  "checkedThrough": "2026-12-09T23:24:21.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1yh03qx",
+      "title": "This shitass claudeslop quest doesn't work and is stuck at 25% even after doing everything (Audible's Exoplanet)",
+      "selfText": "",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yh03qx/",
+      "createdAt": "2026-12-09T20:29:46.000Z"
+    },
+    {
+      "id": "1yh0fmr",
+      "title": "Werwulf 0/5",
+      "selfText": "What do i have to do here?\n\nI dont get Progress even if i do Ch1 first and then Ch2. :o",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yh0fmr/",
+      "createdAt": "2026-12-09T20:44:08.000Z"
+    },
+    {
+      "id": "1yh3z4j",
+      "title": "[Audible's Exoplanet Quest] walkthrough, most title and quest",
+      "selfText": "So, I couldn't get 100% on my alt. It bugged out at Becca and did not grant me any progression. I'm not recording my re-runs but if this happens, go into \"resume experience\" then look at the top left corner, there should be an option for you to restart and do it from a blank slate. \n\nFor titles, I couldn't figure out the last 3. Either they're bugged or I just have skill issue. With that said, here are what we know\n\nLabels are where you can get each titles:\n\nI and II refers to Logan's two-part story, and Final means the area you land on after finishing all 3. \n\n* UNKNOWN. Clue: No rush. The cleaners will keep coming. \\[Logan II?\\]\n* “Pay Respects“ Common: Stayed at Becca's grave until Jeff had said everything he needed to. \\[Final\\[\n* “Food Critic“ Common: Went back to the bird-table food scan in your logbook. \\[After completing Logan\\]\n* “Field Notes“ Common: Opened your logbook and studied one of the images inside. \\[Any\\]\n* “Old Man“ Common: Found Becca's inscription on the transmitter. \\[Final\\]\n* “Something's Off“ Common: Logged your first oddity in Logan's too-perfect neighbourhood. \\[Logan I\\]\n* “All Lights Green“ Common: Brought the transmitter's deploy sequence all the way to green. \\[Becca\\]\n* UKNOWN. Clue: The wall won't wait. Neither should you. \\[Logan II?\\]\n* “Signal Replay“ Uncommon: Played back a previous transmission from your logbook. \\[Any\\]\n* “Bigger Picture“ Rare: Checked your journey in your logbook. \\[Any\\]\n* UNKNOWN. Clue: When the cleaners pass, be part of the furniture. \\[Logan II?\\]\n* “Oxygen to Spare“ Epic: Finished the sled with more than half your oxygen still in the tank. \\[Jeff\\]\n* “Sharp Eye“ Legendary: Identified all five oddities within 90 seconds of arriving in the future. \\[Logan I\\]\n\nI imagine the three I couldn't get have something to do with Logan's second phase, because they mention cleaners which is the little robots there. \n\n0:00 Intro and Becca  \n2:40 Logan I  \n4:26 Logan II  \n7:23 Jeff  \n10:21 final\n\n11:31 Becca rerun. Didn't complete the quest for me, I guess I would have to start over. ",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yh3z4j/",
+      "createdAt": "2026-12-09T23:24:21.000Z"
+    }
+  ]
+}

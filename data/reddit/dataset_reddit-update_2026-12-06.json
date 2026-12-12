@@ -1,0 +1,38 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-06T20:37:10.715Z",
+  "checkedThrough": "2026-12-06T19:52:12.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ye7p1a",
+      "title": "Fortnite/Fortnite Infinite Quest",
+      "selfText": "`Win64\\fortniteclient-win64-shipping.exe`",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ye7p1a/fortnitefortnite_infinite_quest/",
+      "createdAt": "2026-12-06T11:10:38.000Z"
+    },
+    {
+      "id": "1yefirj",
+      "title": "Question about Quest Scorecards",
+      "selfText": "I recently unlocked all Titles for the Dune/Werwulf minigames, and saw the ingame Scorecard got updated (although Werwulf's resetted after a day for some reason)\n\nMy question is, can we see the scorecards of previous games somewhere? I can't seem to find them anywhere on Discord's UI\n\nIf not, what's the point of completing them other than for personal satisfaction?",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yefirj/question_about_quest_scorecards/",
+      "createdAt": "2026-12-06T17:27:50.000Z"
+    },
+    {
+      "id": "1yeh1lb",
+      "title": "3 days nitro price raise",
+      "selfText": "3 days nitro has been changed from 1400 orbs to 2800. :(",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yeh1lb/",
+      "createdAt": "2026-12-06T18:30:51.000Z"
+    },
+    {
+      "id": "1yeizqn",
+      "title": "Fortnite",
+      "selfText": "FortniteGame\\\\Binaries\\\\Win64\\\\FortniteClient-Win64-Shipping.exe",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yeizqn/fortnite/",
+      "createdAt": "2026-12-06T19:52:12.000Z"
+    }
+  ]
+}
