@@ -1,0 +1,38 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-09T11:33:38.268Z",
+  "checkedThrough": "2026-12-09T01:02:09.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1yg7yf5",
+      "title": "[Werwulf] Quest chapter II",
+      "selfText": "these are all the titles that i got:\n\n* “Bound and Sewn“ Common: Stitch the pouch shut.\n* “Bitter Work“ Common: Grind the wolfsbane and berries into paint.\n* “Extinguish“ Common: Blow out the candle.\n* “A Little Light“ Common: Successfully light the candle.\n* “Touch Wood“ Common: Bind the rowan cross.\n* “Lights Out“ Common: Successfully finished Chapter I with the torch switched off.\n* “Scared of the Dark“ Common: Successfully switched on the torch.\n* “Goal Getter“ Common: Successfully added a find to the community goal.\n* “Woodcutter“ Common: Successfully chopped through both fallen-branch barriers.\n* “Candle Ritual“ Uncommon: Extinguish and relight the candle 3 times.\n* **\\[ \"In Good Company\" — Uncommon: Find the cunning woman hiding in the shadows \\]**\n* “Stone Turner“ Uncommon: Successfully turned the hag stone a full circle in the close-up.\n* “Doubling Back“ Rare: Successfully returned to an earlier point on the trail.\n* “Silent Stalker“ Rare: Successfully finished Chapter I with music and sound effects switched off.\n* “All Fingers and Thumbs“ Epic: Click scenery or inactive props 20 times within 10 seconds.\n\nif anyone knows how to get the last one please let me know!",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yg7yf5/",
+      "createdAt": "2026-12-08T20:50:25.000Z"
+    },
+    {
+      "id": "1yg8232",
+      "title": "Marathon Quest",
+      "selfText": "`..\\Marathon\\Marathon.exe`\n\n  \nHow to set up:\n\n1. Go to your Steam directory folder: `Steam\\steamapps\\`.\n2. Copy any existing `.acf` file in that folder, rename it to `appmanifest_3065800.acf`.\n3. Open it with Notepad, clear everything, and paste the following:\n\n&#8203;\n\n    \"AppState\"\n    {\n        \"appid\"     \"3065800\"\n        \"name\"      \"Marathon\"\n        \"installdir\"        \"Marathon\"\n    }\n\n1. Go to `steamapps\\common\\`, create a folder named `Marathon`, and place your renamed `.exe` file (`Marathon.exe`) inside it.\n2. Launch the `.exe` file to complete the quest.\n\n*Note: After completing all these steps, restart Discord a few times or press* `Ctrl + R` *inside Discord so it detects the game properly. Even if Discord doesn't show you playing the game, quest percentage may still count.*",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yg8232/marathon_quest/",
+      "createdAt": "2026-12-08T20:55:03.000Z"
+    },
+    {
+      "id": "1yg9wa6",
+      "title": "[Dune Part Three] Quest Guide: both faction showcase, titles in description",
+      "selfText": "“Plans Within Plans“ Common: Inspect three sectors, then deploy to one you scouted.\n\n“Dust Yourself Off“ Uncommon: After a personal defeat, earn a personal win on any later deployment.\n\n“Back for Seconds“ Uncommon: Return to a sector you’ve played before and finish another run there on a later deployment.\n\n“Follow the Front“ Uncommon: After finishing a run, check Activity in Field Intel, then finish your next run in a different sector.\n\n“The Long Game“ Rare: Finish four separate deployments and earn at least one personal win along the way.\n\n“The Desert Keeps Receipts“ Rare: Inspect a sector, finish a run there, then view that wave’s faction results. Repeat in a different sector.\n\n“Spice Well Earned“ Rare: Earn personal wins in two different sectors.\n\n“Leave Tracks“ Rare: Finish runs in three sectors that share edges in a chain. Any order counts.\n\nThe two faction plays differently, although I think Conspirators have it harder. I showcased both in the gameplay video as my two accounts got different factions. Skip to 0:49 for Imperium and quest guide, start is Conspirators\n\nTips for Conspirators\n\n1. Don't rush. Only fools rush in, run forward while dodging the airstrikes, stop momentarily if necessary\n2. When planting the thumper you're not hittable, so even if you see a strike on the site, if you have enogh time rush in anyways and press space to deploy the thumper. After that run straight for the return line, which is blue on-screen.\n3. Even after you're at the return like keep dodging until the result come up. You can still get shot there.\n\nFor Imperium, yall have the easier game in my opinion\n\n1. Prioritize missiles always, if they connect you fail.\n2. Yeah that's it, other than that just aim for the circles on the ground.\n\nI didn't show the other games cuz the titles just require you to play more, really. For titles, do it like this\n\n1. Scout 3 tiles, any, pick one. Remember which one it is for future run.\n2. Go in and fail on purpose\n3. Redeploy there and win. You should now get Plans Within Plans, Dust Yourself Off and Back for Seconds.\n4. Run two more that are adjacent to whichever tile you picked. You'll get Leave Tracks this way.\n5. Then check Field Intel and launch a mission from there (its the little arrow icon at the bottom). Make sure you launch a different one. That should get you most if not every title. If you miss any, check this post.\n\nTitles and badges are similar for both factions",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yg9wa6/",
+      "createdAt": "2026-12-08T22:14:16.000Z"
+    },
+    {
+      "id": "1ygdhjk",
+      "title": "How Often Does Playtime Update on Badges?",
+      "selfText": "Does the playtime on the badge update in real time, or does it take some time for the hours played to show up?",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ygdhjk/how_often_does_playtime_update_on_badges/",
+      "createdAt": "2026-12-09T01:02:09.000Z"
+    }
+  ]
+}

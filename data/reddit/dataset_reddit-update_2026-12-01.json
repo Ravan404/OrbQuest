@@ -1,0 +1,17 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-01T02:19:23.219Z",
+  "checkedThrough": "2026-11-30T19:18:43.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1y9h23u",
+      "title": "Invokers: Titan Legacy Quest",
+      "selfText": "../InvokersLauncher/Invokers.exe  \n  \nthis one worked for me, give it a try",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1y9h23u/invokers_titan_legacy_quest/",
+      "createdAt": "2026-11-30T19:18:43.000Z"
+    }
+  ]
+}

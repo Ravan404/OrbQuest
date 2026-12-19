@@ -1,0 +1,17 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-14T14:18:23.338Z",
+  "checkedThrough": "2026-12-14T05:40:04.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ykfa79",
+      "title": "Silver Palace Quest",
+      "selfText": "..\\\\Win64\\\\SilverPalaceClient-Win64-Shipping.exe",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ykfa79/silver_palace_quest/",
+      "createdAt": "2026-12-14T05:40:04.000Z"
+    }
+  ]
+}

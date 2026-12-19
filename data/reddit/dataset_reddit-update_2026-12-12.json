@@ -1,0 +1,38 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-12T09:41:11.590Z",
+  "checkedThrough": "2026-12-12T03:36:12.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1yifxrg",
+      "title": "EXODUS Quest",
+      "selfText": "`..\\EXODUS Demo\\Exodus.exe`",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yifxrg/exodus_quest/",
+      "createdAt": "2026-12-11T16:38:10.000Z"
+    },
+    {
+      "id": "1yik037",
+      "title": "ARK: Survival Ascended Quest",
+      "selfText": "Leaving this guide here for future Discord quests featuring this game, as well as for anyone who wants to grab the current **a Noglin Avatar Decoration** right now!\n\n`..\\ARK Survival Ascended\\ShooterGame\\Binaries\\Win64\\ArkAscended.exe`  \n`..\\ARK Survival Ascended\\ArkAscended.exe`\n\nHow to set up:\n\n1. Go to your Steam directory folder: `Steam\\steamapps\\`\n2. Copy any existing `.acf` file in that folder, rename it to `appmanifest_2399830.acf`\n3. Open it with Notepad, clear everything, and paste the following:\n\n&#8203;\n\n    \"AppState\"\n    {\n    \"appid\"\"2399830\"\n    \"name\"\"ARK: Survival Ascended\"\n    \"StateFlags\"\"4\"\n    \"installdir\"\"ARK Survival Ascended\"\n    }\n\n1. Go to `steamapps\\common\\`, create the folder path `ARK Survival Ascended\\ShooterGame\\Binaries\\Win64\\`, and place your renamed `.exe` file (`ArkAscended.exe`) inside it.\n2. Launch the `.exe` file for 15 minutes to complete the quest!\n\n*Note: After completing all these steps, restart Discord a few times or press* `Ctrl + R` *inside Discord so it detects the game properly. Even if Discord doesn't display the game status right away, the quest progress may still count in the background.*",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yik037/ark_survival_ascended_quest/",
+      "createdAt": "2026-12-11T19:22:43.000Z"
+    },
+    {
+      "id": "1yiqq6b",
+      "title": "Aniimo quest anyone?",
+      "selfText": "Can't seem to find the exe name to complete this quest. Help would be greatly appreciated.",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yiqq6b/aniimo_quest_anyone/",
+      "createdAt": "2026-12-12T00:24:01.000Z"
+    },
+    {
+      "id": "1yiub8f",
+      "title": "Path of Exile 2 Quest",
+      "selfText": "`...\\Path of Exile 2\\PathOfExileSteam.exe`",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yiub8f/path_of_exile_2_quest/",
+      "createdAt": "2026-12-12T03:36:12.000Z"
+    }
+  ]
+}
