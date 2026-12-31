@@ -1,0 +1,17 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-02T02:46:06.793Z",
+  "checkedThrough": "2026-12-01T17:51:02.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ya9ztx",
+      "title": "Subnautica 2 Quest",
+      "selfText": "Leaving this guide here for future Discord quests featuring this game, as well as for anyone who wants to grab the current **Waterslug Avatar Decoration** right now!  \n  \n`..\\Subnautica2\\Subnautica2.exe`  \n`..\\Subnautica2\\Binaries\\Win64\\Subnautica2-Win64-Shipping.exe`\n\nHow to set up:\n\n1. Go to your Steam directory folder: `Steam\\steamapps\\`\n2. Copy any existing `.acf`file in that folder, rename it to `appmanifest_1962700.acf`\n3. Open it with Notepad, clear everything, and paste the following:\n\n&#8203;\n\n    \"AppState\"\n    {\n        \"appid\"     \"1962700\"\n        \"name\"      \"Subnautica 2\"\n        \"installdir\"    \"Subnautica2\"\n    }\n\n1. Go to `steamapps\\common\\`, create a folder named `Subnautica2`, and place your renamed `.exe` file (`Subnautica2.exe`) inside it.\n2. Launch the `.exe` file to complete the quest!\n\n*Note: After completing all these steps, restart Discord a few times or press* `Ctrl + R` *inside Discord so it detects the game properly.*",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ya9ztx/subnautica_2_quest/",
+      "createdAt": "2026-12-01T17:51:02.000Z"
+    }
+  ]
+}

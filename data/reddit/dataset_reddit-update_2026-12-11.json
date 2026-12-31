@@ -1,0 +1,24 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-11T15:15:17.660Z",
+  "checkedThrough": "2026-12-11T03:19:47.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1yhaf0w",
+      "title": "Exoplanet quest - I'm stuck in 25%",
+      "selfText": "I completed 3 badges and 10 common quests. How I can fix it?",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yhaf0w/exoplanet_quest_im_stuck_in_25/",
+      "createdAt": "2026-12-10T04:55:52.000Z"
+    },
+    {
+      "id": "1yi1dfo",
+      "title": "Got suspended for using manual .exe method....",
+      "selfText": "![img](zuyzsvu4mu6i1 \"is there actually any safe methods to do quests?\")\n\n",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1yi1dfo/got_suspended_for_using_manual_exe_method/",
+      "createdAt": "2026-12-11T03:19:47.000Z"
+    }
+  ]
+}

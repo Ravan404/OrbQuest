@@ -1,0 +1,17 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-16T21:08:46.756Z",
+  "checkedThrough": "2026-12-16T16:13:20.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ymdeyb",
+      "title": "I think I need some help",
+      "selfText": "I've already completed the quests several times, and my progress keeps resetting. Even though it says 100% completed, my achievements and badges have disappeared. What should I do? Do these badges actually affect anything?",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ymdeyb/",
+      "createdAt": "2026-12-16T16:13:20.000Z"
+    }
+  ]
+}

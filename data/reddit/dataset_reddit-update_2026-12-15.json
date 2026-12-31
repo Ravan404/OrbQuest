@@ -1,0 +1,24 @@
+{
+  "source": "arctic-shift",
+  "subreddit": "DiscordQuests",
+  "fetchedAt": "2026-12-15T14:00:02.379Z",
+  "checkedThrough": "2026-12-15T10:00:22.000Z",
+  "textFormat": "markdown",
+  "note": "Written by scripts/update-game-database.ts: the r/DiscordQuests posts created after the previous snapshots.",
+  "posts": [
+    {
+      "id": "1ykv7p9",
+      "title": "Quests Access Suspended again",
+      "selfText": "This is the second time I get suspended, even though the last time I've ever used a script was back in April. The same happened in August as well...",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ykv7p9/",
+      "createdAt": "2026-12-14T19:06:30.000Z"
+    },
+    {
+      "id": "1ylcqhd",
+      "title": "Old School RuneScape Quest",
+      "selfText": "`..\\RuneLite\\RuneLite.exe`",
+      "url": "https://www.reddit.com/r/DiscordQuests/comments/1ylcqhd/old_school_runescape_quest/",
+      "createdAt": "2026-12-15T10:00:22.000Z"
+    }
+  ]
+}
